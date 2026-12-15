@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aprende Lua desde cero | Curso gratis de Lua 5.5</title>
+<meta name="description" content="Curso gratis de Lua 5.5 en español: 9 módulos y 71 clases con ejercicios interactivos que se ejecutan en el navegador, basado en el Manual de Referencia oficial.">
+<meta name="theme-color" content="#09090b">
+<meta property="og:title" content="Aprende Lua desde cero | Curso gratis de Lua 5.5">
+<meta property="og:description" content="Curso gratis de Lua 5.5 en español: 9 módulos y 71 clases con ejercicios interactivos que se ejecutan en el navegador, basado en el Manual de Referencia oficial.">
+<meta property="og:type" content="website">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-root="./" data-total="71">
+
+<a class="skip" href="#main">Saltar al contenido principal</a>
+<div class="read-progress"><i></i></div>
+<header class="site-header"><div class="inner">
+  
+  <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"></span><span>Aprende <b>Lua</b></span></a>
+  <button class="search-btn" data-open-search aria-label="Buscar clases"><span>Buscar clases...</span><kbd>⌘K</kbd></button>
+  <a class="hdr-link" href="https://www.lua.org/manual/5.5/manual.html" target="_blank" rel="noopener">Manual oficial ↗</a>
+</div></header>
+<main id="main" class="wrap">
+  <section class="hero">
+    <h1 id="heroTitle">Aprende <span class="hl">Lua</span> desde cero.</h1>
+    <div id="heroEditor"><textarea aria-label="Editor de código Lua">-- Esto es Lua: cambia el texto
+-- azul y mira el título.
+local como = 'desde cero'
+
+titulo(&quot;Aprende Lua &quot; .. como .. &quot;.&quot;)</textarea></div>
+    <p class="sub">Curso gratis con 71 clases y ejercicios interactivos. Todo el código se ejecuta en tu navegador con Lua real.</p>
+    <div class="cta"><a class="btn primary" href="clase/introduction/introduction/index.html">Empezar el curso</a><button class="btn" data-open-search>Buscar una clase</button></div>
+    <div class="progress-line"><div class="bar"><i id="courseBar"></i></div><span id="courseTxt"></span><button class="hdr-link" id="resetBtn">Reiniciar</button></div>
+  </section>
+  <ol class="modules">
+    <li class="module" id="modulo-01" data-module data-ids="1">
+      <div class="module-head"><span class="module-num">01</span><h2>Introduction</h2><span class="module-badge">0/1</span></div>
+      <p class="desc">Filosofía embebida, arquitectura de registros y orígenes en PUC-Rio.</p>
+      <ul class="lessons">
+        <li class="d0" data-lesson="1"><a href="clase/introduction/introduction/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">1</span><span class="ttl">Introduction</span><span class="lvl lvl-P">Principiante</span><span class="dur">6 min</span></a></li>
+      </ul>
+    </li>
+
+    <li class="module" id="modulo-02" data-module data-ids="2,2.1,2.2,2.3,2.4,2.5,2.5.1,2.5.2,2.5.3,2.5.4,2.6">
+      <div class="module-head"><span class="module-num">02</span><h2>Basic Concepts</h2><span class="module-badge">0/11</span></div>
+      <p class="desc">Tipos dinámicos, entornos _ENV, errores, metatables, GC y corrutinas.</p>
+      <ul class="lessons">
+        <li class="d0" data-lesson="2"><a href="clase/basic-concepts/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2</span><span class="ttl">Basic Concepts (Visión General)</span><span class="lvl lvl-P">Principiante</span><span class="dur">5 min</span></a></li>
+        <li class="d0" data-lesson="2.1"><a href="clase/basic-concepts/values-and-types/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.1</span><span class="ttl">Values and Types</span><span class="lvl lvl-P">Principiante</span><span class="dur">8 min</span></a></li>
+        <li class="d0" data-lesson="2.2"><a href="clase/basic-concepts/scopes-variables-and-environments/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.2</span><span class="ttl">Scopes, Variables, and Environments</span><span class="lvl lvl-P">Principiante</span><span class="dur">9 min</span></a></li>
+        <li class="d0" data-lesson="2.3"><a href="clase/basic-concepts/error-handling/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.3</span><span class="ttl">Error Handling</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d0" data-lesson="2.4"><a href="clase/basic-concepts/metatables-and-metamethods/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.4</span><span class="ttl">Metatables and Metamethods</span><span class="lvl lvl-I">Intermedio</span><span class="dur">10 min</span></a></li>
+        <li class="d0" data-lesson="2.5"><a href="clase/basic-concepts/garbage-collection/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5</span><span class="ttl">Garbage Collection</span><span class="lvl lvl-I">Intermedio</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="2.5.1"><a href="clase/basic-concepts/incremental-garbage-collection/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5.1</span><span class="ttl">Incremental Garbage Collection</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="2.5.2"><a href="clase/basic-concepts/generational-garbage-collection/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5.2</span><span class="ttl">Generational Garbage Collection</span><span class="lvl lvl-A">Avanzado</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="2.5.3"><a href="clase/basic-concepts/garbage-collection-metamethods/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5.3</span><span class="ttl">Garbage-Collection Metamethods</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="2.5.4"><a href="clase/basic-concepts/weak-tables/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5.4</span><span class="ttl">Weak Tables</span><span class="lvl lvl-A">Avanzado</span><span class="dur">7 min</span></a></li>
+        <li class="d0" data-lesson="2.6"><a href="clase/basic-concepts/coroutines/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.6</span><span class="ttl">Coroutines</span><span class="lvl lvl-I">Intermedio</span><span class="dur">8 min</span></a></li>
+      </ul>
+    </li>
+
+    <li class="module" id="modulo-03" data-module data-ids="3,3.1,3.2,3.3,3.3.1,3.3.2,3.3.3,3.3.4,3.3.5,3.3.6,3.3.7,3.3.8,3.4,3.4.1,3.4.2,3.4.3,3.4.4,3.4.5,3.4.6,3.4.7,3.4.8,3.4.9,3.4.10,3.4.11,3.4.12">
+      <div class="module-head"><span class="module-num">03</span><h2>The Language</h2><span class="module-badge">0/25</span></div>
+      <p class="desc">Convenciones léxicas, sentencias, variables &lt;close&gt;, expresiones y operadores.</p>
+      <ul class="lessons">
+        <li class="d0" data-lesson="3"><a href="clase/the-language/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3</span><span class="ttl">The Language (Visión General)</span><span class="lvl lvl-P">Principiante</span><span class="dur">5 min</span></a></li>
+        <li class="d0" data-lesson="3.1"><a href="clase/the-language/lexical-conventions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.1</span><span class="ttl">Lexical Conventions</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d0" data-lesson="3.2"><a href="clase/the-language/variables/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.2</span><span class="ttl">Variables</span><span class="lvl lvl-P">Principiante</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="3.3"><a href="clase/the-language/statements/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3</span><span class="ttl">Statements</span><span class="lvl lvl-P">Principiante</span><span class="dur">5 min</span></a></li>
+        <li class="d1" data-lesson="3.3.1"><a href="clase/the-language/blocks/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.1</span><span class="ttl">Blocks</span><span class="lvl lvl-P">Principiante</span><span class="dur">5 min</span></a></li>
+        <li class="d1" data-lesson="3.3.2"><a href="clase/the-language/chunks/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.2</span><span class="ttl">Chunks</span><span class="lvl lvl-I">Intermedio</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="3.3.3"><a href="clase/the-language/assignment/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.3</span><span class="ttl">Assignment</span><span class="lvl lvl-P">Principiante</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="3.3.4"><a href="clase/the-language/control-structures/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.4</span><span class="ttl">Control Structures</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="3.3.5"><a href="clase/the-language/for-statement/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.5</span><span class="ttl">For Statement</span><span class="lvl lvl-P">Principiante</span><span class="dur">8 min</span></a></li>
+        <li class="d1" data-lesson="3.3.6"><a href="clase/the-language/function-calls-as-statements/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.6</span><span class="ttl">Function Calls as Statements</span><span class="lvl lvl-P">Principiante</span><span class="dur">5 min</span></a></li>
+        <li class="d1" data-lesson="3.3.7"><a href="clase/the-language/variable-declarations/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.7</span><span class="ttl">Variable Declarations</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="3.3.8"><a href="clase/the-language/to-be-closed-variables/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.8</span><span class="ttl">To-be-closed Variables</span><span class="lvl lvl-A">Avanzado</span><span class="dur">8 min</span></a></li>
+        <li class="d0" data-lesson="3.4"><a href="clase/the-language/expressions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4</span><span class="ttl">Expressions</span><span class="lvl lvl-P">Principiante</span><span class="dur">5 min</span></a></li>
+        <li class="d1" data-lesson="3.4.1"><a href="clase/the-language/arithmetic-operators/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.1</span><span class="ttl">Arithmetic Operators</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="3.4.2"><a href="clase/the-language/bitwise-operators/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.2</span><span class="ttl">Bitwise Operators</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="3.4.3"><a href="clase/the-language/coercions-and-conversions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.3</span><span class="ttl">Coercions and Conversions</span><span class="lvl lvl-P">Principiante</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="3.4.4"><a href="clase/the-language/relational-operators/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.4</span><span class="ttl">Relational Operators</span><span class="lvl lvl-P">Principiante</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="3.4.5"><a href="clase/the-language/logical-operators/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.5</span><span class="ttl">Logical Operators</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="3.4.6"><a href="clase/the-language/concatenation/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.6</span><span class="ttl">Concatenation</span><span class="lvl lvl-P">Principiante</span><span class="dur">5 min</span></a></li>
+        <li class="d1" data-lesson="3.4.7"><a href="clase/the-language/the-length-operator/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.7</span><span class="ttl">The Length Operator</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="3.4.8"><a href="clase/the-language/precedence/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.8</span><span class="ttl">Precedence</span><span class="lvl lvl-P">Principiante</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="3.4.9"><a href="clase/the-language/table-constructors/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.9</span><span class="ttl">Table Constructors</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="3.4.10"><a href="clase/the-language/function-calls/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.10</span><span class="ttl">Function Calls</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="3.4.11"><a href="clase/the-language/function-definitions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.11</span><span class="ttl">Function Definitions</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="3.4.12"><a href="clase/the-language/lists-of-expressions-multiple-results-and-adjustment/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.12</span><span class="ttl">Lists of Expressions, Multiple Results, and Adjustment</span><span class="lvl lvl-I">Intermedio</span><span class="dur">7 min</span></a></li>
+      </ul>
+    </li>
+
+    <li class="module" id="modulo-04" data-module data-ids="4,4.1,4.1.1,4.1.2,4.1.3,4.2,4.3,4.4,4.4.1,4.5,4.6,4.7">
+      <div class="module-head"><span class="module-num">04</span><h2>The Application Program Interface</h2><span class="module-badge">0/12</span></div>
+      <p class="desc">Interoperabilidad con C: pila virtual, C closures, Registry, errores y yields.</p>
+      <ul class="lessons">
+        <li class="d0" data-lesson="4"><a href="clase/the-application-program-interface/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4</span><span class="ttl">The Application Program Interface (Visión General)</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="4.1"><a href="clase/the-application-program-interface/the-stack/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.1</span><span class="ttl">The Stack</span><span class="lvl lvl-A">Avanzado</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="4.1.1"><a href="clase/the-application-program-interface/stack-size/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.1.1</span><span class="ttl">Stack Size</span><span class="lvl lvl-A">Avanzado</span><span class="dur">5 min</span></a></li>
+        <li class="d1" data-lesson="4.1.2"><a href="clase/the-application-program-interface/valid-and-acceptable-indices/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.1.2</span><span class="ttl">Valid and Acceptable Indices</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="4.1.3"><a href="clase/the-application-program-interface/pointers-to-strings/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.1.3</span><span class="ttl">Pointers to Strings</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="4.2"><a href="clase/the-application-program-interface/c-closures/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.2</span><span class="ttl">C Closures</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="4.3"><a href="clase/the-application-program-interface/registry/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.3</span><span class="ttl">Registry</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="4.4"><a href="clase/the-application-program-interface/error-handling-in-c/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.4</span><span class="ttl">Error Handling in C</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="4.4.1"><a href="clase/the-application-program-interface/status-codes/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.4.1</span><span class="ttl">Status Codes</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="4.5"><a href="clase/the-application-program-interface/handling-yields-in-c/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.5</span><span class="ttl">Handling Yields in C</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="4.6"><a href="clase/the-application-program-interface/functions-and-types/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.6</span><span class="ttl">Functions and Types</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="4.7"><a href="clase/the-application-program-interface/the-debug-interface/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.7</span><span class="ttl">The Debug Interface</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+      </ul>
+    </li>
+
+    <li class="module" id="modulo-05" data-module data-ids="5,5.1">
+      <div class="module-head"><span class="module-num">05</span><h2>The Auxiliary Library</h2><span class="module-badge">0/2</span></div>
+      <p class="desc">Biblioteca auxiliar lauxlib.h: validación de argumentos, buffers y userdata.</p>
+      <ul class="lessons">
+        <li class="d0" data-lesson="5"><a href="clase/the-auxiliary-library/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">5</span><span class="ttl">The Auxiliary Library (Visión General)</span><span class="lvl lvl-A">Avanzado</span><span class="dur">5 min</span></a></li>
+        <li class="d0" data-lesson="5.1"><a href="clase/the-auxiliary-library/functions-and-types/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">5.1</span><span class="ttl">Functions and Types</span><span class="lvl lvl-A">Avanzado</span><span class="dur">8 min</span></a></li>
+      </ul>
+    </li>
+
+    <li class="module" id="modulo-06" data-module data-ids="6,6.1,6.2,6.3,6.4,6.5,6.5.1,6.5.2,6.6,6.7,6.8,6.9,6.10,6.11">
+      <div class="module-head"><span class="module-num">06</span><h2>The Standard Libraries</h2><span class="module-badge">0/14</span></div>
+      <p class="desc">Todas las librerías estándar: Basic, Coroutine, Package, String, UTF-8, Table, Math, I/O, OS y Debug.</p>
+      <ul class="lessons">
+        <li class="d0" data-lesson="6"><a href="clase/the-standard-libraries/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6</span><span class="ttl">The Standard Libraries (Visión General)</span><span class="lvl lvl-P">Principiante</span><span class="dur">5 min</span></a></li>
+        <li class="d0" data-lesson="6.1"><a href="clase/the-standard-libraries/loading-the-libraries-in-c-code/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.1</span><span class="ttl">Loading the Libraries in C code</span><span class="lvl lvl-A">Avanzado</span><span class="dur">5 min</span></a></li>
+        <li class="d0" data-lesson="6.2"><a href="clase/the-standard-libraries/basic-functions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.2</span><span class="ttl">Basic Functions</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d0" data-lesson="6.3"><a href="clase/the-standard-libraries/coroutine-manipulation/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.3</span><span class="ttl">Coroutine Manipulation</span><span class="lvl lvl-I">Intermedio</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="6.4"><a href="clase/the-standard-libraries/modules/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.4</span><span class="ttl">Modules</span><span class="lvl lvl-I">Intermedio</span><span class="dur">7 min</span></a></li>
+        <li class="d0" data-lesson="6.5"><a href="clase/the-standard-libraries/string-manipulation/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.5</span><span class="ttl">String Manipulation</span><span class="lvl lvl-P">Principiante</span><span class="dur">6 min</span></a></li>
+        <li class="d1" data-lesson="6.5.1"><a href="clase/the-standard-libraries/patterns/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.5.1</span><span class="ttl">Patterns</span><span class="lvl lvl-I">Intermedio</span><span class="dur">7 min</span></a></li>
+        <li class="d1" data-lesson="6.5.2"><a href="clase/the-standard-libraries/format-strings-for-pack-and-unpack/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.5.2</span><span class="ttl">Format Strings for Pack and Unpack</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="6.6"><a href="clase/the-standard-libraries/utf-8-support/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.6</span><span class="ttl">UTF-8 Support</span><span class="lvl lvl-I">Intermedio</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="6.7"><a href="clase/the-standard-libraries/table-manipulation/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.7</span><span class="ttl">Table Manipulation</span><span class="lvl lvl-P">Principiante</span><span class="dur">7 min</span></a></li>
+        <li class="d0" data-lesson="6.8"><a href="clase/the-standard-libraries/mathematical-functions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.8</span><span class="ttl">Mathematical Functions</span><span class="lvl lvl-P">Principiante</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="6.9"><a href="clase/the-standard-libraries/input-and-output-facilities/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.9</span><span class="ttl">Input and Output Facilities</span><span class="lvl lvl-I">Intermedio</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="6.10"><a href="clase/the-standard-libraries/operating-system-facilities/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.10</span><span class="ttl">Operating System Facilities</span><span class="lvl lvl-I">Intermedio</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="6.11"><a href="clase/the-standard-libraries/the-debug-library/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.11</span><span class="ttl">The Debug Library</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+      </ul>
+    </li>
+
+    <li class="module" id="modulo-07" data-module data-ids="7">
+      <div class="module-head"><span class="module-num">07</span><h2>Lua Standalone</h2><span class="module-badge">0/1</span></div>
+      <p class="desc">El intérprete CLI lua, opciones -e/-l/-i/-E/-W, LUA_INIT y la tabla arg.</p>
+      <ul class="lessons">
+        <li class="d0" data-lesson="7"><a href="clase/lua-standalone/lua-standalone/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">7</span><span class="ttl">Lua Standalone</span><span class="lvl lvl-I">Intermedio</span><span class="dur">7 min</span></a></li>
+      </ul>
+    </li>
+
+    <li class="module" id="modulo-08" data-module data-ids="8,8.1,8.2,8.3">
+      <div class="module-head"><span class="module-num">08</span><h2>Incompatibilities with the Previous Version</h2><span class="module-badge">0/4</span></div>
+      <p class="desc">Guía de migración de Lua 5.4 a Lua 5.5 en lenguaje, librerías y C-API.</p>
+      <ul class="lessons">
+        <li class="d0" data-lesson="8"><a href="clase/incompatibilities-with-the-previous-version/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">8</span><span class="ttl">Incompatibilities with the Previous Version (Visión General)</span><span class="lvl lvl-I">Intermedio</span><span class="dur">5 min</span></a></li>
+        <li class="d0" data-lesson="8.1"><a href="clase/incompatibilities-with-the-previous-version/incompatibilities-in-the-language/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">8.1</span><span class="ttl">Incompatibilities in the Language</span><span class="lvl lvl-I">Intermedio</span><span class="dur">7 min</span></a></li>
+        <li class="d0" data-lesson="8.2"><a href="clase/incompatibilities-with-the-previous-version/incompatibilities-in-the-libraries/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">8.2</span><span class="ttl">Incompatibilities in the Libraries</span><span class="lvl lvl-I">Intermedio</span><span class="dur">6 min</span></a></li>
+        <li class="d0" data-lesson="8.3"><a href="clase/incompatibilities-with-the-previous-version/incompatibilities-in-the-api/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">8.3</span><span class="ttl">Incompatibilities in the API</span><span class="lvl lvl-A">Avanzado</span><span class="dur">6 min</span></a></li>
+      </ul>
+    </li>
+
+    <li class="module" id="modulo-09" data-module data-ids="9">
+      <div class="module-head"><span class="module-num">09</span><h2>The Complete Syntax of Lua</h2><span class="module-badge">0/1</span></div>
+      <p class="desc">La gramática formal completa de Lua 5.5 en notación EBNF extendida.</p>
+      <ul class="lessons">
+        <li class="d0" data-lesson="9"><a href="clase/the-complete-syntax-of-lua/the-complete-syntax-of-lua/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">9</span><span class="ttl">The Complete Syntax of Lua</span><span class="lvl lvl-A">Avanzado</span><span class="dur">8 min</span></a></li>
+      </ul>
+    </li>
+    <li class="coming">Próximamente, más clases</li>
+  </ol>
+</main>
+
+<footer class="site-footer">
+  Hecho con ♥ por Valeryco para aprender Lua· Contenido basado en el
+  <a href="https://www.lua.org/manual/5.5/manual.html" target="_blank" rel="noopener">Manual de Referencia de Lua 5.5</a>.
+  Inspirado en <a href="https://www.aprendejavascript.dev/" target="_blank" rel="noopener">aprendejavascript.dev</a>.
+</footer>
+
+<div class="modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Buscar clases">
+  <div class="palette">
+    <input type="search" placeholder="Buscar clases y submódulos (71 temas)..." aria-label="Buscar">
+    <ul role="listbox"></ul>
+  </div>
+</div>
+
+<script src="./vendor/fengari-web.js"></script>
+<script src="./js/highlight.js"></script>
+<script src="./js/runner.js"></script>
+<script src="./js/search-index.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>

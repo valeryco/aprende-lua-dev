@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.5 Garbage Collection | Aprende Lua</title>
+<meta name="description" content="Lua limpia la memoria que ya no usas, tú no tienes que hacerlo.">
+<meta name="theme-color" content="#09090b">
+<meta property="og:title" content="2.5 Garbage Collection | Aprende Lua">
+<meta property="og:description" content="Lua limpia la memoria que ya no usas, tú no tienes que hacerlo.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../css/styles.css">
+</head>
+<body data-root="../../../" data-total="71">
+
+<a class="skip" href="#main">Saltar al contenido principal</a>
+<div class="read-progress"><i></i></div>
+<header class="site-header"><div class="inner">
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir índice de clases" aria-expanded="false">☰ Índice</button>
+  <a class="brand" href="../../../index.html"><span class="brand-mark" aria-hidden="true"></span><span>Aprende <b>Lua</b></span></a>
+  <button class="search-btn" data-open-search aria-label="Buscar clases"><span>Buscar clases...</span><kbd>⌘K</kbd></button>
+  <a class="hdr-link" href="https://www.lua.org/manual/5.5/manual.html" target="_blank" rel="noopener">Manual oficial ↗</a>
+</div></header>
+<div class="lesson-layout">
+  <aside class="sidebar" id="sidebar" aria-label="Índice del curso">
+    <details><summary><span class="n">01</span>Introduction</summary>
+      <ul><li class="d0" data-lesson="1"><a href="../../../clase/introduction/introduction/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">1</span>Introduction</a></li></ul>
+    </details>
+    <details open><summary><span class="n">02</span>Basic Concepts</summary>
+      <ul><li class="d0" data-lesson="2"><a href="../../../clase/basic-concepts/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2</span>Basic Concepts (Visión General)</a></li><li class="d0" data-lesson="2.1"><a href="../../../clase/basic-concepts/values-and-types/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.1</span>Values and Types</a></li><li class="d0" data-lesson="2.2"><a href="../../../clase/basic-concepts/scopes-variables-and-environments/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.2</span>Scopes, Variables, and Environments</a></li><li class="d0" data-lesson="2.3"><a href="../../../clase/basic-concepts/error-handling/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.3</span>Error Handling</a></li><li class="d0" data-lesson="2.4"><a href="../../../clase/basic-concepts/metatables-and-metamethods/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.4</span>Metatables and Metamethods</a></li><li class="d0" data-lesson="2.5"><a href="../../../clase/basic-concepts/garbage-collection/index.html" aria-current="page"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5</span>Garbage Collection</a></li><li class="d1" data-lesson="2.5.1"><a href="../../../clase/basic-concepts/incremental-garbage-collection/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5.1</span>Incremental Garbage Collection</a></li><li class="d1" data-lesson="2.5.2"><a href="../../../clase/basic-concepts/generational-garbage-collection/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5.2</span>Generational Garbage Collection</a></li><li class="d1" data-lesson="2.5.3"><a href="../../../clase/basic-concepts/garbage-collection-metamethods/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5.3</span>Garbage-Collection Metamethods</a></li><li class="d1" data-lesson="2.5.4"><a href="../../../clase/basic-concepts/weak-tables/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.5.4</span>Weak Tables</a></li><li class="d0" data-lesson="2.6"><a href="../../../clase/basic-concepts/coroutines/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">2.6</span>Coroutines</a></li></ul>
+    </details>
+    <details><summary><span class="n">03</span>The Language</summary>
+      <ul><li class="d0" data-lesson="3"><a href="../../../clase/the-language/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3</span>The Language (Visión General)</a></li><li class="d0" data-lesson="3.1"><a href="../../../clase/the-language/lexical-conventions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.1</span>Lexical Conventions</a></li><li class="d0" data-lesson="3.2"><a href="../../../clase/the-language/variables/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.2</span>Variables</a></li><li class="d0" data-lesson="3.3"><a href="../../../clase/the-language/statements/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3</span>Statements</a></li><li class="d1" data-lesson="3.3.1"><a href="../../../clase/the-language/blocks/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.1</span>Blocks</a></li><li class="d1" data-lesson="3.3.2"><a href="../../../clase/the-language/chunks/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.2</span>Chunks</a></li><li class="d1" data-lesson="3.3.3"><a href="../../../clase/the-language/assignment/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.3</span>Assignment</a></li><li class="d1" data-lesson="3.3.4"><a href="../../../clase/the-language/control-structures/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.4</span>Control Structures</a></li><li class="d1" data-lesson="3.3.5"><a href="../../../clase/the-language/for-statement/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.5</span>For Statement</a></li><li class="d1" data-lesson="3.3.6"><a href="../../../clase/the-language/function-calls-as-statements/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.6</span>Function Calls as Statements</a></li><li class="d1" data-lesson="3.3.7"><a href="../../../clase/the-language/variable-declarations/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.7</span>Variable Declarations</a></li><li class="d1" data-lesson="3.3.8"><a href="../../../clase/the-language/to-be-closed-variables/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.3.8</span>To-be-closed Variables</a></li><li class="d0" data-lesson="3.4"><a href="../../../clase/the-language/expressions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4</span>Expressions</a></li><li class="d1" data-lesson="3.4.1"><a href="../../../clase/the-language/arithmetic-operators/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.1</span>Arithmetic Operators</a></li><li class="d1" data-lesson="3.4.2"><a href="../../../clase/the-language/bitwise-operators/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.2</span>Bitwise Operators</a></li><li class="d1" data-lesson="3.4.3"><a href="../../../clase/the-language/coercions-and-conversions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.3</span>Coercions and Conversions</a></li><li class="d1" data-lesson="3.4.4"><a href="../../../clase/the-language/relational-operators/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.4</span>Relational Operators</a></li><li class="d1" data-lesson="3.4.5"><a href="../../../clase/the-language/logical-operators/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.5</span>Logical Operators</a></li><li class="d1" data-lesson="3.4.6"><a href="../../../clase/the-language/concatenation/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.6</span>Concatenation</a></li><li class="d1" data-lesson="3.4.7"><a href="../../../clase/the-language/the-length-operator/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.7</span>The Length Operator</a></li><li class="d1" data-lesson="3.4.8"><a href="../../../clase/the-language/precedence/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.8</span>Precedence</a></li><li class="d1" data-lesson="3.4.9"><a href="../../../clase/the-language/table-constructors/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.9</span>Table Constructors</a></li><li class="d1" data-lesson="3.4.10"><a href="../../../clase/the-language/function-calls/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.10</span>Function Calls</a></li><li class="d1" data-lesson="3.4.11"><a href="../../../clase/the-language/function-definitions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.11</span>Function Definitions</a></li><li class="d1" data-lesson="3.4.12"><a href="../../../clase/the-language/lists-of-expressions-multiple-results-and-adjustment/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">3.4.12</span>Lists of Expressions, Multiple Results, and Adjustment</a></li></ul>
+    </details>
+    <details><summary><span class="n">04</span>The Application Program Interface</summary>
+      <ul><li class="d0" data-lesson="4"><a href="../../../clase/the-application-program-interface/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4</span>The Application Program Interface (Visión General)</a></li><li class="d0" data-lesson="4.1"><a href="../../../clase/the-application-program-interface/the-stack/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.1</span>The Stack</a></li><li class="d1" data-lesson="4.1.1"><a href="../../../clase/the-application-program-interface/stack-size/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.1.1</span>Stack Size</a></li><li class="d1" data-lesson="4.1.2"><a href="../../../clase/the-application-program-interface/valid-and-acceptable-indices/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.1.2</span>Valid and Acceptable Indices</a></li><li class="d1" data-lesson="4.1.3"><a href="../../../clase/the-application-program-interface/pointers-to-strings/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.1.3</span>Pointers to Strings</a></li><li class="d0" data-lesson="4.2"><a href="../../../clase/the-application-program-interface/c-closures/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.2</span>C Closures</a></li><li class="d0" data-lesson="4.3"><a href="../../../clase/the-application-program-interface/registry/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.3</span>Registry</a></li><li class="d0" data-lesson="4.4"><a href="../../../clase/the-application-program-interface/error-handling-in-c/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.4</span>Error Handling in C</a></li><li class="d1" data-lesson="4.4.1"><a href="../../../clase/the-application-program-interface/status-codes/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.4.1</span>Status Codes</a></li><li class="d0" data-lesson="4.5"><a href="../../../clase/the-application-program-interface/handling-yields-in-c/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.5</span>Handling Yields in C</a></li><li class="d0" data-lesson="4.6"><a href="../../../clase/the-application-program-interface/functions-and-types/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.6</span>Functions and Types</a></li><li class="d0" data-lesson="4.7"><a href="../../../clase/the-application-program-interface/the-debug-interface/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">4.7</span>The Debug Interface</a></li></ul>
+    </details>
+    <details><summary><span class="n">05</span>The Auxiliary Library</summary>
+      <ul><li class="d0" data-lesson="5"><a href="../../../clase/the-auxiliary-library/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">5</span>The Auxiliary Library (Visión General)</a></li><li class="d0" data-lesson="5.1"><a href="../../../clase/the-auxiliary-library/functions-and-types/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">5.1</span>Functions and Types</a></li></ul>
+    </details>
+    <details><summary><span class="n">06</span>The Standard Libraries</summary>
+      <ul><li class="d0" data-lesson="6"><a href="../../../clase/the-standard-libraries/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6</span>The Standard Libraries (Visión General)</a></li><li class="d0" data-lesson="6.1"><a href="../../../clase/the-standard-libraries/loading-the-libraries-in-c-code/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.1</span>Loading the Libraries in C code</a></li><li class="d0" data-lesson="6.2"><a href="../../../clase/the-standard-libraries/basic-functions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.2</span>Basic Functions</a></li><li class="d0" data-lesson="6.3"><a href="../../../clase/the-standard-libraries/coroutine-manipulation/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.3</span>Coroutine Manipulation</a></li><li class="d0" data-lesson="6.4"><a href="../../../clase/the-standard-libraries/modules/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.4</span>Modules</a></li><li class="d0" data-lesson="6.5"><a href="../../../clase/the-standard-libraries/string-manipulation/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.5</span>String Manipulation</a></li><li class="d1" data-lesson="6.5.1"><a href="../../../clase/the-standard-libraries/patterns/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.5.1</span>Patterns</a></li><li class="d1" data-lesson="6.5.2"><a href="../../../clase/the-standard-libraries/format-strings-for-pack-and-unpack/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.5.2</span>Format Strings for Pack and Unpack</a></li><li class="d0" data-lesson="6.6"><a href="../../../clase/the-standard-libraries/utf-8-support/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.6</span>UTF-8 Support</a></li><li class="d0" data-lesson="6.7"><a href="../../../clase/the-standard-libraries/table-manipulation/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.7</span>Table Manipulation</a></li><li class="d0" data-lesson="6.8"><a href="../../../clase/the-standard-libraries/mathematical-functions/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.8</span>Mathematical Functions</a></li><li class="d0" data-lesson="6.9"><a href="../../../clase/the-standard-libraries/input-and-output-facilities/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.9</span>Input and Output Facilities</a></li><li class="d0" data-lesson="6.10"><a href="../../../clase/the-standard-libraries/operating-system-facilities/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.10</span>Operating System Facilities</a></li><li class="d0" data-lesson="6.11"><a href="../../../clase/the-standard-libraries/the-debug-library/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">6.11</span>The Debug Library</a></li></ul>
+    </details>
+    <details><summary><span class="n">07</span>Lua Standalone</summary>
+      <ul><li class="d0" data-lesson="7"><a href="../../../clase/lua-standalone/lua-standalone/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">7</span>Lua Standalone</a></li></ul>
+    </details>
+    <details><summary><span class="n">08</span>Incompatibilities with the Previous Version</summary>
+      <ul><li class="d0" data-lesson="8"><a href="../../../clase/incompatibilities-with-the-previous-version/vision-general/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">8</span>Incompatibilities with the Previous Version (Visión General)</a></li><li class="d0" data-lesson="8.1"><a href="../../../clase/incompatibilities-with-the-previous-version/incompatibilities-in-the-language/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">8.1</span>Incompatibilities in the Language</a></li><li class="d0" data-lesson="8.2"><a href="../../../clase/incompatibilities-with-the-previous-version/incompatibilities-in-the-libraries/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">8.2</span>Incompatibilities in the Libraries</a></li><li class="d0" data-lesson="8.3"><a href="../../../clase/incompatibilities-with-the-previous-version/incompatibilities-in-the-api/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">8.3</span>Incompatibilities in the API</a></li></ul>
+    </details>
+    <details><summary><span class="n">09</span>The Complete Syntax of Lua</summary>
+      <ul><li class="d0" data-lesson="9"><a href="../../../clase/the-complete-syntax-of-lua/the-complete-syntax-of-lua/index.html"><span class="tick" aria-hidden="true">✓</span><span class="sec">9</span>The Complete Syntax of Lua</a></li></ul>
+    </details></aside>
+  <main id="main" class="lesson">
+    <nav class="crumbs" aria-label="Migas de pan"><a href="../../../index.html">Inicio</a><span>/</span><a href="../../../index.html#modulo-02">02 Basic Concepts</a></nav>
+    <p class="eyebrow">Sección 2.5 · 6 min · <span class="lvl lvl-I">Intermedio</span></p>
+    <h1>Garbage Collection</h1>
+    <a class="manual-link" href="https://www.lua.org/manual/5.5/manual.html#2.5" target="_blank" rel="noopener">Ver en el manual oficial ↗</a>
+
+    <section class="simple" aria-labelledby="simple-h">
+      <p class="simple-tag" id="simple-h">💡 En palabras simples</p>
+      <p class="simple-lead">Lua limpia la memoria que ya no usas, tú no tienes que hacerlo.</p>
+      <p>Imagina un <strong>camión de la basura</strong> que pasa solo y se lleva lo que nadie usa. Eso es el recolector de basura (<em>garbage collector</em>). Si dejas de usar un dato, Lua lo borra en algún momento.</p>
+      <p>Con <code>collectgarbage("count")</code> puedes ver cuánta memoria usa tu programa, en kilobytes.</p>
+      <div class="tip"><strong>Ojo:</strong> No necesitas llamar al recolector manualmente en el 99 % de los casos. Déjalo trabajar.</div>
+      <dl class="words"><div><dt>memoria</dt><dd>espacio de la computadora donde viven tus datos mientras el programa corre</dd></div><div><dt>recolector de basura</dt><dd>el sistema que libera memoria que ya no se usa</dd></div></dl>
+    </section>
+
+    <details class="deep">
+      <summary>Profundizar: explicación técnica del manual</summary>
+      <p class="lead">Gestión automática de memoria en Lua, alcance de objetos vivos vs muertos y control mediante collectgarbage().</p>
+      <div class="prose">
+          <p>Lua realiza gestión automática de memoria mediante un <strong>recolector de basura (Garbage Collector)</strong> que libera periódicamente todos los objetos muertos (cadenas, tablas, funciones, userdata y threads inaccesibles desde cualquier variable viva o desde el registro de C).</p>
+          <p>Un objeto se considera muerto en cuanto el recolector garantiza que no volverá a ser accedido durante la ejecución normal del programa. En Lua 5.5 el recolector soporta dos estrategias complementarias: <strong>modo incremental</strong> y <strong>modo generacional</strong>, configurables mediante <code>collectgarbage()</code> en Lua o <code>lua_gc()</code> en C.</p>
+        </div>
+    </details>
+
+    <section class="try-block" aria-labelledby="try-h">
+      <h2 class="block-title" id="try-h">Pruébalo tú mismo <small>Ctrl/⌘ + Enter para ejecutar</small></h2>
+      <div class="reto"><strong>🎯 Tu turno:</strong> Antes de imprimir la memoria, crea una tabla con 1000 elementos usando un <code>for</code> y mira si sube el número.</div>
+      <div data-try><textarea aria-label="Editor de código Lua">local memoriaKB = collectgarbage(&quot;count&quot;)
+print(&quot;Memoria actual en uso (KB):&quot;, memoriaKB)</textarea></div>
+      <div class="toolbar">
+        <button class="btn primary" data-run>▶ Ejecutar</button>
+        <button class="btn" data-reset>Restablecer</button>
+        <button class="btn" data-clear>Limpiar consola</button>
+      </div>
+      <div class="console"><div class="bar"><span>Consola</span><span class="ms"></span></div><pre aria-live="polite"></pre></div>
+    </section>
+
+    <section aria-labelledby="quiz-h">
+      <h2 class="block-title" id="quiz-h">Comprueba lo aprendido <small>sale de “En palabras simples”</small></h2>
+      <div class="quiz" data-correct="3" data-explanation="Es como un camión de basura que pasa solo y se lleva lo que nadie usa. Con &lt;code&gt;collectgarbage(&quot;count&quot;)&lt;/code&gt; ves cuánta memoria usas.">
+        <p class="q">¿Qué hace el recolector de basura?</p>
+        <div class="opts"><button class="opt" data-i="0"><span class="k">A</span><span>Borra tus archivos</span></button><button class="opt" data-i="1"><span class="k">B</span><span>Cierra el programa cuando termina</span></button><button class="opt" data-i="2"><span class="k">C</span><span>Hace más lento el programa a propósito</span></button><button class="opt" data-i="3"><span class="k">D</span><span>Libera la memoria de lo que ya nadie usa</span></button></div>
+        <p class="explain" hidden></p>
+      </div>
+    </section>
+
+    <div class="complete-row"><button class="btn" id="completeBtn" data-id="2.5">Marcar como completada</button></div>
+
+    <nav class="pager" aria-label="Navegación entre clases">
+      <a class="prev" href="../../../clase/basic-concepts/metatables-and-metamethods/index.html"><small>← Anterior</small><span>2.4 Metatables and Metamethods</span></a>
+      <a class="next" href="../../../clase/basic-concepts/incremental-garbage-collection/index.html"><small>Siguiente →</small><span>2.5.1 Incremental Garbage Collection</span></a>
+    </nav>
+  </main>
+</div>
+
+<footer class="site-footer">
+  Hecho con ♥ para aprender Lua · Contenido basado en el
+  <a href="https://www.lua.org/manual/5.5/manual.html" target="_blank" rel="noopener">Manual de Referencia de Lua 5.5</a>.
+  Inspirado en <a href="https://www.aprendejavascript.dev/" target="_blank" rel="noopener">aprendejavascript.dev</a>.
+</footer>
+
+<div class="modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Buscar clases">
+  <div class="palette">
+    <input type="search" placeholder="Buscar clases y submódulos (71 temas)..." aria-label="Buscar">
+    <ul role="listbox"></ul>
+  </div>
+</div>
+
+<script src="../../../vendor/fengari-web.js"></script>
+<script src="../../../js/highlight.js"></script>
+<script src="../../../js/runner.js"></script>
+<script src="../../../js/search-index.js"></script>
+<script src="../../../js/app.js"></script>
+</body>
+</html>
