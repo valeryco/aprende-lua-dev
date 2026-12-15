@@ -3,6 +3,8 @@
 Curso interactivo de Lua 5.5 en español, inspirado en aprendejavascript.dev.
 9 módulos y 71 clases (capítulos y secciones del Manual de Referencia de Lua 5.5).
 
+https://valeryco.github.io/aprende-lua-dev/
+
 ## Usar
 Abre `index.html` en el navegador, o sirve la carpeta (`npx serve .` / `python3 -m http.server`).
 No necesita instalar nada: el intérprete de Lua (Fengari) va incluido en `vendor/`.
